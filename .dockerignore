@@ -1,0 +1,17 @@
+.git
+.gitignore
+.venv
+.env
+
+__pycache__
+.ipynb_checkpoints
+
+data/
+models/
+reports/
+
+checkpoints/
+logs/
+runs/
+wandb/
+.cache/

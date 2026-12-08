@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+
+# Data
+data/raw/*
+data/processed/*
+
+# Models
+models/*
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+
+# Training logs
+logs/
+runs/
+wandb/
+
+# Cache
+.cache/
+
+# Keep empty directories
+!.gitkeep
