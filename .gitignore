@@ -30,3 +30,4 @@ wandb/
 
 # Keep empty directories
 !.gitkeep
+bitext.zip

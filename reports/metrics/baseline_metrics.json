@@ -1,0 +1,8 @@
+{
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "evaluation_examples": 81,
+    "total_inference_time": 656.0883393287659,
+    "average_inference_time": 8.099856041095874,
+    "max_new_tokens": 512,
+    "do_sample": false
+}
