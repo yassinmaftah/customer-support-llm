@@ -4,11 +4,11 @@
     "local_test": true,
     "rank": 8,
     "lora_alpha": 16,
-    "training_time_seconds": 12.580773115158081,
-    "peak_gpu_memory_gib": 3.496037006378174,
+    "training_time_seconds": 22.107446670532227,
+    "peak_gpu_memory_gib": 9.467906951904297,
     "trainable_parameters": 2179072,
-    "training_loss": 2.282610321044922,
-    "validation_loss": 2.2198832035064697,
-    "epochs_completed": 0.2,
-    "global_steps": 5
+    "training_loss": 1.4579761385917664,
+    "validation_loss": 1.2251818180084229,
+    "epochs_completed": 1.0,
+    "global_steps": 50
 }

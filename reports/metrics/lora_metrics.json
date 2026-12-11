@@ -1,0 +1,14 @@
+{
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "method": "LoRA",
+    "local_test": false,
+    "rank": 8,
+    "lora_alpha": 16,
+    "training_time_seconds": 5411.02644944191,
+    "peak_gpu_memory_gib": 10.33917236328125,
+    "trainable_parameters": 2179072,
+    "training_loss": 0.546268429504825,
+    "validation_loss": 0.5695582032203674,
+    "epochs_completed": 10.0,
+    "global_steps": 13470
+}

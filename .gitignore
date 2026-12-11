@@ -31,3 +31,16 @@ wandb/
 # Keep empty directories
 !.gitkeep
 bitext.zip
+
+
+# Temporary backups and archives
+*.zip
+*.tar.gz
+
+# Previous evaluation outputs
+reports/metrics/baseline_predictions_previous.csv
+
+# Local environments
+.venv/
+.venv-vllm/
+__pycache__/

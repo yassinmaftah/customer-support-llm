@@ -6,11 +6,11 @@
     "lora_alpha": 16,
     "quantization": "NF4",
     "double_quantization": true,
-    "training_time_seconds": 19.14781093597412,
-    "peak_gpu_memory_gib": 2.4939961433410645,
+    "training_time_seconds": 29.564722776412964,
+    "peak_gpu_memory_gib": 8.831901550292969,
     "trainable_parameters": 2179072,
-    "training_loss": 2.2340979099273683,
-    "validation_loss": 2.1587271690368652,
-    "epochs_completed": 0.2,
-    "global_steps": 5
+    "training_loss": 1.5016798448562623,
+    "validation_loss": 1.3227230310440063,
+    "epochs_completed": 1.0,
+    "global_steps": 50
 }

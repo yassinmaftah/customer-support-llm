@@ -1,0 +1,16 @@
+{
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "method": "QLoRA",
+    "local_test": false,
+    "rank": 8,
+    "lora_alpha": 16,
+    "quantization": "NF4",
+    "double_quantization": true,
+    "training_time_seconds": 5914.734222412109,
+    "peak_gpu_memory_gib": 9.742485046386719,
+    "trainable_parameters": 2179072,
+    "training_loss": 0.4152130496174473,
+    "validation_loss": 0.5738018751144409,
+    "epochs_completed": 10.0,
+    "global_steps": 13470
+}
